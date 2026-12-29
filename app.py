@@ -67,4 +67,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-prin('This is a known bug')
+print('This is a known bug')
